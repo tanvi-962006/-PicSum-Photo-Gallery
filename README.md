@@ -1,16 +1,86 @@
-# React + Vite
+# 🖼️ PicSum Photo Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, paginated photo gallery built with React that fetches stunning images from the [Picsum Photos API](https://picsum.photos/). Browse through pages of beautiful photographs, view photographer credits, and open full-resolution images with a single click.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **📸 Dynamic Image Grid** — Fetches and displays curated photos from Picsum in a responsive layout
+- **📄 Pagination** — Navigate through pages of photos with Prev/Next controls
+- **🔍 Full-Resolution View** — Click any image to open the original full-size photo
+- **👤 Photographer Credits** — Displays the author name beneath each image
+- **🎨 Modern UI** — Dark theme with smooth hover animations and clean typography
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Technology | Purpose |
+|---|---|
+| [React 19](https://react.dev/) | UI framework |
+| [Vite](https://vite.dev/) | Build tool & dev server |
+| [Tailwind CSS 4](https://tailwindcss.com/) | Utility-first styling |
+| [Axios](https://axios-http.com/) | HTTP requests |
+| [Picsum Photos API](https://picsum.photos/) | Image source |
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- npm
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/picsum-photo-gallery.git
+   cd picsum-photo-gallery
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the dev server**
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:5173](http://localhost:5173) in your browser
+
+## 📁 Project Structure
+
+```
+project-gallery/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   └── card.jsx        # Reusable photo card component
+│   ├── App.jsx              # Main app with data fetching & pagination
+│   ├── index.css            # Global styles
+│   └── main.jsx             # Entry point
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+
+## 🙌 Acknowledgements
+
+- [Picsum Photos](https://picsum.photos/) for the free image API
+- [Unsplash](https://unsplash.com/) photographers for the beautiful images
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
